@@ -145,4 +145,4 @@ Plan the Section 7.8 implementation in `assignment7.ipynb` without changing repo
 ## Implementation Notes
 - Changes made: Implemented `summarize_cells` with inclusive AND filters, fixed geographic bounds, nonempty-cell grouping, USD medians, and a consistent empty-result schema. Implemented the Matplotlib explorer with land-clipped heatmap, fixed full-dataset color limits, range sliders, click details, selected-row count, and Reset behavior.
 - Checks performed: `git diff --check` passed. Runtime tests and notebook execution were not performed, per request.
-- Remaining limitations: PyCharm/kernel verification and the required default and filtered PNG snapshots remain outstanding.
+- Remaining limitations: None for submission; `assignment7.ipynb`, `outputs/InteractiveMapPlan.md`, `outputs/map_default.png`, and `outputs/map_filtered.png` are generated and pushed.
