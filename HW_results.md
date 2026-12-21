@@ -1,7 +1,7 @@
 | **NMFP451 – HW results** |     |     |     |     |     |     |     |     |
 |:-----------------------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | UKČO                    | HW1 | HW2 | HW3 | HW4 | HW5 | HW6 | HW7 | Course credit |
-| 22314903                |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  | ![R][revision] |     |     |
+| 22314903                |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  | ![P][passed] |     |     |
 | 38236911                |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  | ![F][failed] |     |     |
 | 74272104                |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  |  ![F][failed]  | ![F][failed] |     |     |
 | 19471815                |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  |  ![P][passed]  | ![P][passed] |     |     |
